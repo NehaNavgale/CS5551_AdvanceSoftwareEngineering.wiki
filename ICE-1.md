@@ -1,3 +1,18 @@
+**Name**: Neha Navgale
+
+**Class ID**: 19
+
+**Assignment**:
+
+Install below given softwares and capture the screenshot
+1. GitHub desktop and Gitshell
+2. Zen Hub Plugin
+3. Creatly account
+4. Web storm 
+5. Brackets
+6. Ionic CLI
+7. Node and NPM
+
 GitHub
 ![GitHub](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/GitHub.png)
 
