@@ -1,8 +1,4 @@
-**Name**: Neha Navgale
-
-**Class ID**: 19
-
-**Assignment**:
+**Lab 1 Assignment** 
 
 Install below given softwares and capture the screenshot
 1. GitHub desktop and Gitshell
