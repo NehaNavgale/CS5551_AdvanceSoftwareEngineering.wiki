@@ -20,9 +20,10 @@ allows multiple people to work on single code by creating branches. Developers  
 Git desktop allows developers to clone the repository to local machine and can work on it.  
 ![GitHubDesktop](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/GitHub_Desktop.png)
 
-**GitShell**
+**GitBash**
 
 It is a command line interface for performing various operation on GitHub repository stored locally and can push or pull the changes to remote repository.
+![GitBash](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/GitBash.png)
 
 **ZenHub**
 
