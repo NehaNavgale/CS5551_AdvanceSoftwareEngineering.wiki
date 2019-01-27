@@ -1,7 +1,7 @@
 **Lab 1 Assignment** 
 
 Install below given softwares and capture the screenshot
-1. GitHub desktop and Gitshell
+1. GitHub desktop and GitBash
 2. Zen Hub Plugin
 3. Creatly account
 4. Web storm 
