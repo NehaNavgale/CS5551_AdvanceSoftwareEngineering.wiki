@@ -51,8 +51,10 @@ Responsive UI for this application is created using HTML, CSS and Bootstrap clas
 
 **Validation:**
 Validations are added to guide user if any incorrect input is provided. On the load of the web application a message is displayed on the right side box instructing user to enter the state code, city name and click on button. 
+![General Message](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/General%20Instruction.png)
 
 If any incorrect state code or city name is entered and click on button error message will be displayed in the right grid asking user to enter the correct values.
+![Error Message](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/Error%20message.png)
 
 For validation we have used *ngIf="condition".
 
