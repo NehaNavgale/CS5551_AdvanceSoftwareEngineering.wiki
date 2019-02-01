@@ -30,8 +30,9 @@ In order to create a Angular project we have followed below steps:
 4. Installed tsLint using command: **npm install tslint typescript**
 5. Installed Bootstrap using command: **npm install bootstrap**
 6. In order to run the default angular project run the command: ng-serve. It will build the app and will start the web server on port 4200. To open the application on browser we used URL: http://localhost:4200/
+7. Added weather component in project using command: **ng generate component weather**
 
 ### UI Design:
-
+Responsive UI for this application is created using HTML, CSS and Bootstrap classes in file 'weather.component.html'. The application has two input fields for user to enter the State Code and City Name. 
  
 
