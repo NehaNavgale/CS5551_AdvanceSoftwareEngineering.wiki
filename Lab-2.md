@@ -29,5 +29,9 @@ In order to create a Angular project we have followed below steps:
 3. Navigate to project directory: **cd weatherReport**
 4. Installed tsLint using command: **npm install tslint typescript**
 5. Installed Bootstrap using command: **npm install bootstrap**
+6. In order to run the default angular project run the command: ng-serve. It will build the app and will start the web server on port 4200. To open the application on browser we used URL: http://localhost:4200/
 
+### UI Design:
+
+ 
 
