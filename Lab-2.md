@@ -42,5 +42,16 @@ Responsive UI for this application is created using HTML, CSS and Bootstrap clas
 
 **Typescript Code:**
 
+
+**Input:**
+
+**Output:**
+
+**Validation:**
+
+**Issues:**
+
+**Conclusion:**
+
  
 
