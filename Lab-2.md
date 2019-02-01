@@ -50,10 +50,19 @@ Responsive UI for this application is created using HTML, CSS and Bootstrap clas
 ![Output](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/Output.png)
 
 **Validation:**
+Validations are added to guide user if any incorrect input is provided. On the load of the web application a message is displayed on the right side box instructing user to enter the state code, city name and click on button. 
+
+If any incorrect state code or city name is entered and click on button error message will be displayed in the right grid asking user to enter the correct values.
+
+For validation we have used *ngIf="condition".
+
 
 **Issues:**
+[API](http://api.wunderground.com/api/36b799dc821d5836/forecast/q/CA/San_Francisco.json) for getting hourly forecast provided in the Lab-2 Assignment was not returning the hourly forecast instead it was returning day-night forecast. We have checked this with TA and after her confirmation we are using hourly forecast API provided by **wunderground**.
+
+Correct API that we are using in Assignment: http://api.wunderground.com/api/36b799dc821d5836/hourly/q/MO/kansas%20city.json
 
 **Conclusion:**
-
+While working on this assignment we learned HTML5, CSS, Bootstrap, Angular 6 and Typescript.
  
 
