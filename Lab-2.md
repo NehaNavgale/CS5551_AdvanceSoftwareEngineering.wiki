@@ -18,3 +18,16 @@ WebStorm, GitHub
 ## Framework Used:
 Bootstrap, Angular
 
+## Introduction:
+The Weather Report application is a single page application to display the weather details. The application has two input fields: State Code and City Name. Once user enter the correct state code and city name and click on Get weather Details current weather details and next five hours of data will be displayed.
+
+## Design/Implementation:
+### Develop Angular Project:
+In order to create a Angular project we have followed below steps:
+1. Installed Angular using command: **npm install -g @angular/cli**
+2. Created new angular project using command: **ng new weatherReport**. This will create all the files and install packages required for any angular project.
+3. Navigate to project directory: **cd weatherReport**
+4. Installed tsLint using command: **npm install tslint typescript**
+5. Installed Bootstrap using command: **npm install bootstrap**
+
+
