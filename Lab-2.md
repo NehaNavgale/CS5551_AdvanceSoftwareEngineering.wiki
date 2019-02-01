@@ -32,7 +32,14 @@ In order to create a Angular project we have followed below steps:
 6. In order to run the default angular project run the command: ng-serve. It will build the app and will start the web server on port 4200. To open the application on browser we used URL: http://localhost:4200/
 7. Added weather component in project using command: **ng generate component weather**
 
-### UI Design:
-Responsive UI for this application is created using HTML, CSS and Bootstrap classes in file 'weather.component.html'. The application has two input fields for user to enter the State Code and City Name. 
+**Wireframe:**
+
+
+**UI Design:**
+Responsive UI for this application is created using HTML, CSS and Bootstrap classes in file 'weather.component.html'. We have created Bootstrap grid structure. Application has two input fields for user to enter the State Code and City Name on the left grid along with a button 'Get Weather Details'. On the right grid a default message is displayed instructing user to enter the required details and click on button. Once user enters the correct State Code, City Name and click on 'Get Weather Details' right grid will display the current weather of entered city and a new grid will be displayed at the bottom which has 5 columns which will display the next five hours of weather forecast. Below is the screenshot:
+
+
+**Typescript Code:**
+
  
 
