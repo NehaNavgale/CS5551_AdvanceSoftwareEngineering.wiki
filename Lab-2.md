@@ -50,6 +50,7 @@ Before creating a UI of application we have created a draft wireframe.
 
 1.Responsive UI for this application is created using HTML, CSS and Bootstrap classes in HTML file 'weather.component.html' and CSS file 'weather.component.css'. 
 2.We have created Bootstrap grid structure for different components of UI. 
+
   -> Divided the screen into two rows. **First row has two columns** in which one column has **search form** that has two
      input fields for user to enter the State Code and City Name on the left grid along with a button 'Get Weather 
      Details'and the other column displays a default message is displayed instructing user to enter the required details 
