@@ -30,6 +30,17 @@ The Weather Report application is a single page application to display the weath
 
 ### Design/Implementation:
 
+**Develop Angular Project:**
+
+In order to create a Angular project we have followed below steps:
+1. Installed Angular using command: **npm install -g @angular/cli**. Angular CLI 7.2.3 is installed.
+2. Created new angular project using command: **ng new weatherReport**. This will create all the files and install packages required for any angular project.
+3. Navigate to project directory: **cd weatherReport**
+4. Installed tsLint using command: **npm install tslint typescript**
+5. Installed Bootstrap using command: **npm install bootstrap**
+6. In order to run the default angular project run the command: ng-serve. It will build the app and will start the web server on port 4200. To open the application on browser we used URL: http://localhost:4200/
+7. Added weather component in project using command: **ng generate component weather**
+
 **Wireframe:**
 
 Before creating a UI of application we have created a draft wireframe.
@@ -47,20 +58,7 @@ Responsive UI for this application is created using HTML, CSS and Bootstrap clas
 
 ![CSS Code](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/CSS2.png)
 
-**Develop Angular Project:**
-
-In order to create a Angular project we have followed below steps:
-1. Installed Angular using command: **npm install -g @angular/cli**. Angular CLI 7.2.3 is installed.
-2. Created new angular project using command: **ng new weatherReport**. This will create all the files and install packages required for any angular project.
-3. Navigate to project directory: **cd weatherReport**
-4. Installed tsLint using command: **npm install tslint typescript**
-5. Installed Bootstrap using command: **npm install bootstrap**
-6. In order to run the default angular project run the command: ng-serve. It will build the app and will start the web server on port 4200. To open the application on browser we used URL: http://localhost:4200/
-7. Added weather component in project using command: **ng generate component weather**
-
-
-
-**Typescript Code:**
+**Code:**
 
 
 ![Typescript Code](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/TS_Code.png)
