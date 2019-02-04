@@ -22,7 +22,7 @@ WebStorm, GitHub
 
 ### Framework Used:
 
-Bootstrap-4, Angular-7
+Bootstrap-4, Angular-7.2.3
 
 ### Introduction:
 
@@ -103,6 +103,6 @@ Correct API that we are using in Assignment: http://api.wunderground.com/api/36b
 
 **Conclusion:**
 
-While working on this assignment we learned HTML5, CSS, Bootstrap, Angular 6 and Typescript.
+While working on this assignment we learned HTML5, CSS, Bootstrap, Angular 7.2.3 and Typescript.
  
 
