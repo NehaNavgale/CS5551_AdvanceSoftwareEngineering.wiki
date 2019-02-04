@@ -38,10 +38,18 @@ Before creating a UI of application we have created a draft wireframe.
 ![WireFrame](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/WireFrame.png)
 
 **UI Design:**
-Responsive UI for this application is created using HTML, CSS and Bootstrap classes in file 'weather.component.html'. We have created Bootstrap grid structure for different components of UI. Application has two input fields for user to enter the State Code and City Name on the left grid along with a button 'Get Weather Details'. On the right grid a default message is displayed instructing user to enter the required details and click on button. Once user enters the correct State Code, City Name and click on 'Get Weather Details' right grid will display the current weather of entered city and a new grid will be displayed at the bottom which has 5 columns which will display the next five hours of weather forecast. Below is the screenshot:
+Responsive UI for this application is created using HTML, CSS and Bootstrap classes in file 'weather.component.html'. We have created Bootstrap grid structure for different components of UI. Application has two input fields for user to enter the State Code and City Name on the left grid along with a button 'Get Weather Details'. On the right grid a default message is displayed instructing user to enter the required details and click on button. Once user enters the correct State Code, City Name and click on 'Get Weather Details' right grid will display the current weather of entered city and a new grid will be displayed at the bottom which has 5 columns which will display the next five hours of weather forecast. Below is the screenshot of HTML and CSS code:
+![HTML Code](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/HTML_Code1.png)
 
+![HTML Code](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/HTML_Code2.png)
+
+![CSS Code](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/CSS1.png)
+
+![CSS Code](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/CSS2.png)
 
 **Typescript Code:**
+
+![Typescript Code](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/TS_Code.png)
 
 **Input:**
 ![Input](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/Input.png)
