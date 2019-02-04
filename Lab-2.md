@@ -61,7 +61,7 @@ Before creating a UI of application we have created a draft wireframe.
   hours of weather forecast.**
 
  Below is the screenshot of HTML and CSS code:
-
+In this weather.component.html file we have created the template for weather report and added validations, data binding.
 ![HTML Code](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/HTML_Code1.png)
 
 ![HTML Code](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/HTML_Code2.png)
@@ -72,6 +72,7 @@ Before creating a UI of application we have created a draft wireframe.
 
 **Type Script Code:**
 
+In this **weather.component.ts** file we have added code for accessing the data from api given using http client get method.
 
 ![Typescript Code](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/TS_Code.png)
 
