@@ -57,8 +57,8 @@ Before creating a UI of application we have created a draft wireframe.
   and click on button. Once user enters the correct State Code, City Name and click on 'Get Weather Details' **right 
   column will display the current weather of entered city**
 * Second row will display the hourly forecast of weather.This grid is visible only after clicking the 'Get Weather 
-  Details' button.**This row has code for only one column that is repeated for 5 times using a ' *ngFor ' to display next 
-  5 hours of weather forecast.**
+  Details' button. ** This row has code for only one column that is repeated for 5 times using a ' *ngFor ' to display 
+  next 5 hours of weather forecast. **
 
  Below is the screenshot of HTML and CSS code:
 
