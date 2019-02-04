@@ -22,7 +22,7 @@ WebStorm, GitHub
 
 ### Framework Used:
 
-Bootstrap, Angular
+Bootstrap-4, Angular-7
 
 ### Introduction:
 
@@ -48,7 +48,16 @@ Before creating a UI of application we have created a draft wireframe.
 
 **UI Design:**
 
-Responsive UI for this application is created using HTML, CSS and Bootstrap classes in HTML file 'weather.component.html' and CSS file 'weather.component.css'. We have created Bootstrap grid structure for different components of UI. Application has two input fields for user to enter the State Code and City Name on the left grid along with a button 'Get Weather Details'. On the right grid a default message is displayed instructing user to enter the required details and click on button. Once user enters the correct State Code, City Name and click on 'Get Weather Details' right grid will display the current weather of entered city and a new grid will be displayed at the bottom having 5 columns which will display the next five hours of weather forecast. Below is the screenshot of HTML and CSS code:
+1.Responsive UI for this application is created using HTML, CSS and Bootstrap classes in HTML file 'weather.component.html' and CSS file 'weather.component.css'. 
+2.We have created Bootstrap grid structure for different components of UI. 
+  -> Divided the screen into two rows. **First row has two columns** in which one column has **search form** that has two
+     input fields for user to enter the State Code and City Name on the left grid along with a button 'Get Weather 
+     Details'and the other column displays a default message is displayed instructing user to enter the required details 
+     and click on button. Once user enters the correct State Code, City Name and click on 'Get Weather Details' **right 
+     column will display the current weather of entered city**
+
+
+Application has two input fields for user to enter the State Code and City Name on the left grid along with a button 'Get Weather Details'. On the right grid a default message is displayed instructing user to enter the required details and click on button. Once user enters the correct State Code, City Name and click on 'Get Weather Details' right grid will display the current weather of entered city and a new grid will be displayed at the bottom having 5 columns which will display the next five hours of weather forecast. Below is the screenshot of HTML and CSS code:
 
 ![HTML Code](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/HTML_Code1.png)
 
